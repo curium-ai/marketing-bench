@@ -1,0 +1,10 @@
+# The audit budget every published run used. Changing any value makes results incomparable.
+budget:
+  max_turns: 48
+  max_tool_calls: 200
+  max_web_searches: 20
+  max_input_tokens: 5000000
+  max_output_tokens: 100000
+  max_seconds: 1800
+  response_max_tokens: 32000
+  max_context_tokens: 360000

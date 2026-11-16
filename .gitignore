@@ -1,0 +1,27 @@
+# Credentials: keep only the template.
+.env
+.env.*
+!.env.example
+
+# Python environments, bytecode and build outputs.
+.venv/
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+*.egg-info/
+
+# Tool caches.
+.pytest_cache/
+.ruff_cache/
+
+# The dataset and run outputs live outside the repository.
+/data/
+/runs/
+/results/
+*.sqlite
+
+# OS and editor files.
+.DS_Store
+*.swp
+*~
