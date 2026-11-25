@@ -1,6 +1,6 @@
 # Marketing-Bench
 
-Marketing-Bench measures how well an agent audits a brand's website: it must detect the issues introduced into a snapshot of a real brand site and correct them. Read the paper (TODO: arXiv) for how the benchmark was built and for results.
+Marketing-Bench measures how well an agent audits a brand's website: it must detect the issues introduced into a snapshot of a real brand site and correct them. Read the [paper](https://arxiv.org/abs/2611.32012) for how the benchmark was built and for results.
 
 - Dataset (train and validation splits): [`CuriumAI/Marketing-Bench`](https://huggingface.co/datasets/CuriumAI/Marketing-Bench)
 - The test set stays private. To evaluate a model on it, contact [Curium AI](https://curium.ai).
@@ -97,7 +97,12 @@ To get a model scored on the private test set, open a pull request with the code
 ## Citation
 
 ```bibtex
-TODO: arXiv
+@article{balaji2026marketingbench,
+  title   = {Marketing-Bench: Evaluating Frontier Models and Agents on Real-World Marketing Capabilities},
+  author  = {Balaji, Sumanth and Gupta, Siddharth and Deshpande, Ameet and Murahari, Vishvak and Narasimhan, Karthik},
+  journal = {arXiv preprint arXiv:2611.32012},
+  year    = {2026}
+}
 ```
 
 ## License
