@@ -97,11 +97,14 @@ To get a model scored on the private test set, open a pull request with the code
 ## Citation
 
 ```bibtex
-@article{balaji2026marketingbench,
-  title   = {Marketing-Bench: Evaluating Frontier Models and Agents on Real-World Marketing Capabilities},
-  author  = {Balaji, Sumanth and Gupta, Siddharth and Deshpande, Ameet and Murahari, Vishvak and Narasimhan, Karthik},
-  journal = {arXiv preprint arXiv:2611.32012},
-  year    = {2026}
+@misc{balaji2026marketingbench,
+  title         = {Marketing-Bench: Evaluating Frontier Models and Agents on Real-World Marketing Capabilities},
+  author        = {Sumanth Balaji and Siddharth Gupta and Ameet Deshpande and Vishvak Murahari and Karthik Narasimhan},
+  year          = {2026},
+  eprint        = {2611.32012},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2611.32012}
 }
 ```
 
